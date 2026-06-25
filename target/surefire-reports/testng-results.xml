@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-18T14:32:30 IST" name="Suite" finished-at="2026-06-18T14:34:15 IST" duration-ms="104909">
+    <groups>
+      <group name="purchase">
+        <method signature="Standalonetest2Test.submitorder(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Rishabhframeworkdesign.Standalonetest2Test@6dc17b83]" name="submitorder" class="Rishabhframeworkdesign.Standalonetest2Test"/>
+      </group> <!-- purchase -->
+      <group name="error">
+        <method signature="ErrorValidations.ErrorValidation()[pri:0, instance:Rishabhframeworkdesign.ErrorValidations@2a4fb17b]" name="ErrorValidation" class="Rishabhframeworkdesign.ErrorValidations"/>
+      </group> <!-- error -->
+    </groups>
+    <test started-at="2026-06-18T14:32:30 IST" name="SubmitOrder" finished-at="2026-06-18T14:34:07 IST" duration-ms="97103">
+      <class name="Rishabhframeworkdesign.Standalonetest2Test">
+        <test-method signature="submitorder(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Rishabhframeworkdesign.Standalonetest2Test@6dc17b83]" started-at="2026-06-18T14:32:30 IST" name="submitorder" data-provider="getdata" finished-at="2026-06-18T14:33:04 IST" duration-ms="33426" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rishav45@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[PRODOTtt@1234]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[ZARA COAT 3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitorder -->
+        <test-method signature="submitorder(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Rishabhframeworkdesign.Standalonetest2Test@6dc17b83]" started-at="2026-06-18T14:33:04 IST" name="submitorder" data-provider="getdata" finished-at="2026-06-18T14:33:35 IST" duration-ms="31490" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sinharishav71@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[PRODOTtt@1234]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[ADIDAS ORIGINAL]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitorder -->
+        <test-method signature="orderverification()[pri:0, instance:Rishabhframeworkdesign.Standalonetest2Test@6dc17b83]" started-at="2026-06-18T14:33:35 IST" name="orderverification" finished-at="2026-06-18T14:34:07 IST" depends-on-methods="Rishabhframeworkdesign.Standalonetest2Test.submitorder" duration-ms="32101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderverification -->
+      </class> <!-- Rishabhframeworkdesign.Standalonetest2Test -->
+    </test> <!-- SubmitOrder -->
+    <test started-at="2026-06-18T14:34:07 IST" name="ErrorValidation" finished-at="2026-06-18T14:34:15 IST" duration-ms="7722">
+      <class name="Rishabhframeworkdesign.ErrorValidations">
+        <test-method signature="ErrorValidation()[pri:0, instance:Rishabhframeworkdesign.ErrorValidations@2a4fb17b]" started-at="2026-06-18T14:34:07 IST" name="ErrorValidation" finished-at="2026-06-18T14:34:15 IST" duration-ms="7718" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ErrorValidation -->
+      </class> <!-- Rishabhframeworkdesign.ErrorValidations -->
+    </test> <!-- ErrorValidation -->
+  </suite> <!-- Suite -->
+</testng-results>

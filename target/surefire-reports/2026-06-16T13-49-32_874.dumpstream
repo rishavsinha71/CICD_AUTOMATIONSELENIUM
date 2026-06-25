@@ -1,0 +1,5 @@
+# Created at 2026-06-16T13:49:33.009
+Boot Manifest-JAR contains absolute paths in classpath 'G:\Seleniumframworkdesign\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
